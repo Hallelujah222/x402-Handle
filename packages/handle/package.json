@@ -1,0 +1,27 @@
+{
+  "name": "handle",
+  "version": "0.1.0",
+  "description": "handle CLI — bootstrap x402-Stellar providers (handle init)",
+  "type": "module",
+  "packageManager": "bun@1.3.13",
+  "bin": {
+    "handle": "./bin/handle.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test",
+    "verify": "bun run typecheck && bun test"
+  },
+  "dependencies": {
+    "@flovia/x402-stellar": "workspace:*",
+    "@stellar/stellar-sdk": "^16.0.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.13",
+    "typescript": "^6.0.3"
+  },
+  "license": "MIT"
+}

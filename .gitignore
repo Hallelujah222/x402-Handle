@@ -33,6 +33,21 @@ apps/*/reports/service-read-models/
 apps/*/fixtures/generated-analytics/
 
 tmp/
+.bun/
+.bun.zip
+.bun-new.zip
+.bun-install.ps1
+.bun-install.log
+.bun-version.txt
+.verify-run.ps1
+verify-run.log
+.fetch-bun.ps1
+fetch-bun.log
+.pr-title.txt
+.pr-body.md
+.pr-result.json
+.probe.txt
+.dl-ok
 
 data/analytics/
 reports/analytics/
